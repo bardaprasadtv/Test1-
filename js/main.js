@@ -2,6 +2,34 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 
+  // ----- theme toggle (persists)
+  const themeToggle = $("#themeToggle");
+  const THEME_KEY = "theme";
+
+  const getPreferredTheme = () => {
+    try {
+      const stored = localStorage.getItem(THEME_KEY);
+      if (stored === "light" || stored === "dark") return stored;
+    } catch {}
+
+    return window.matchMedia?.("(prefers-color-scheme: dark)")?.matches ? "dark" : "light";
+  };
+
+  const applyTheme = (theme) => {
+    document.documentElement.dataset.theme = theme;
+    themeToggle?.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+  };
+
+  applyTheme(getPreferredTheme());
+  themeToggle?.addEventListener("click", () => {
+    const current = document.documentElement.dataset.theme || "light";
+    const next = current === "dark" ? "light" : "dark";
+    try {
+      localStorage.setItem(THEME_KEY, next);
+    } catch {}
+    applyTheme(next);
+  });
+
   // ----- header solid on scroll
   const header = $("#siteHeader");
   const onScrollHeader = () => {
@@ -56,6 +84,26 @@
   document.addEventListener("click", (e) => {
     if (!ddWrap) return;
     if (!ddWrap.contains(e.target)) closeDropdown();
+  });
+
+  // close mobile menu on navigation click
+  $$("[data-nav]").forEach((a) => a.addEventListener("click", closeMenu));
+
+  // smooth-scroll for same-page anchors (and close overlays)
+  document.addEventListener("click", (e) => {
+    const a = e.target?.closest?.("a[href^='#']");
+    if (!a) return;
+    const href = a.getAttribute("href");
+    if (!href || href === "#") return;
+
+    const id = href.slice(1);
+    const target = document.getElementById(id);
+    if (!target) return;
+
+    e.preventDefault();
+    closeMenu();
+    closeDropdown();
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
   // ----- reveal on scroll
