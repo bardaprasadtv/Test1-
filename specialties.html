@@ -3,380 +3,312 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Singh's Cafe — Bold brews and bright mornings." />
-  <title>Singh’s Cafe | Our Specialties</title>
+  <meta name="description" content="Singh’s Cafe — signature offerings designed for premium perception and consistent execution." />
+  <title>Singh’s Cafe | Signature Offerings</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 
 <body class="has-fixed-header">
   <a class="sr-only" href="#main">Skip to content</a>
 
-<header class="site-header" id="siteHeader">
-  <div class="container header-inner">
-    <a class="logo" href="index.html" aria-label="Singh's Cafe home">
-      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8zm12 1h2a3 3 0 0 1 0 6h-2v-2h2a1 1 0 0 0 0-2h-2V9zM6 20h10v2H6v-2z"/></svg></span>
-      <span class="logo-name">Singh’s Cafe</span>
-    </a>
-
-    <nav class="nav" aria-label="Primary">
-      <a data-nav href="index.html">Home</a>
-
-      <div class="nav-item">
-        <button id="specialtiesDropdownBtn" class="dropdown-btn" type="button" aria-expanded="false" aria-haspopup="true">
-          Our Specialties <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16.5 5.5 10l1.4-1.4L12 13.7l5.1-5.1L18.5 10 12 16.5z"/></svg>
-        </button>
-        <div class="dropdown" id="specialtiesDropdownMenu" role="menu" aria-label="Specialties menu">
-          <a role="menuitem" href="specialties.html#coffee">Coffee</a>
-          <a role="menuitem" href="specialties.html#tea">Tea</a>
-          <a role="menuitem" href="specialties.html#bakery">Bakery</a>
-          <a role="menuitem" href="specialties.html#seasonal">Seasonal</a>
-          <a role="menuitem" href="specialties.html">View all</a>
-        </div>
-      </div>
-
-      <a data-nav href="about.html">About</a>
-      <a data-nav href="contact.html">Contact</a>
-    </nav>
-
-    <div class="header-actions">
-      <div class="cart-pill" title="Demo cart (local only)">
-        <span aria-hidden="true">🧺</span>
-        <span class="cart-count" id="cartCount" aria-label="Cart item count">0</span>
-      </div>
-
-      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5z"/></svg>
-      </button>
-
-      <button class="btn btn-primary" type="button" data-modal="order">Order Online</button>
-
-      <button class="icon-btn hamburger" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuOverlay">
-        <span class="hamburger-lines" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </span>
-      </button>
-    </div>
-  </div>
-</header>
-
-<!-- Mobile fullscreen menu -->
-<div class="menu-overlay" id="menuOverlay" aria-hidden="true">
-  <div class="menu-panel">
-    <div class="menu-top">
-      <div class="logo" aria-label="Singh's Cafe">
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Singh's Cafe home">
         <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8zm12 1h2a3 3 0 0 1 0 6h-2v-2h2a1 1 0 0 0 0-2h-2V9zM6 20h10v2H6v-2z"/></svg></span>
         <span class="logo-name">Singh’s Cafe</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="about.html">About</a>
+        <a class="is-active" href="specialties.html">Offerings</a>
+        <a data-nav href="contact.html">Franchise Enquiry</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5z"/></svg>
+        </button>
+
+        <a class="btn btn-primary" href="contact.html#franchise">Partner With Us</a>
+
+        <button class="icon-btn hamburger" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuOverlay">
+          <span class="hamburger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
       </div>
-      <button class="icon-btn" id="closeMenuBtn" type="button" aria-label="Close menu">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7 4.3 4.3l6.3 6.3 6.3-6.3 1.4 1.4z"/></svg>
-      </button>
     </div>
+  </header>
 
-    <div class="menu-links" aria-label="Mobile navigation">
-      <a data-nav href="index.html">Home</a>
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+    <div class="menu-panel">
+      <div class="menu-top">
+        <div class="logo" aria-label="Singh's Cafe">
+          <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8zm12 1h2a3 3 0 0 1 0 6h-2v-2h2a1 1 0 0 0 0-2h-2V9zM6 20h10v2H6v-2z"/></svg></span>
+          <span class="logo-name">Singh’s Cafe</span>
+        </div>
+        <button class="icon-btn" id="closeMenuBtn" type="button" aria-label="Close menu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7 4.3 4.3l6.3 6.3 6.3-6.3 1.4 1.4z"/></svg>
+        </button>
+      </div>
 
-      <details class="menu-accordion">
-        <summary>Our Specialties</summary>
-        <a href="specialties.html#coffee">Coffee</a>
-        <a href="specialties.html#tea">Tea</a>
-        <a href="specialties.html#bakery">Bakery</a>
-        <a href="specialties.html#seasonal">Seasonal</a>
-        <a href="specialties.html">View all</a>
-      </details>
+      <div class="menu-links" aria-label="Mobile navigation">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="about.html">About</a>
+        <a href="#coffee">Coffee</a>
+        <a href="#tea">Tea</a>
+        <a href="#bakery">Bakery</a>
+        <a href="#seasonal">Seasonal</a>
+        <a data-nav href="contact.html">Franchise Enquiry</a>
+      </div>
 
-      <a data-nav href="about.html">About</a>
-      <a data-nav href="contact.html">Contact</a>
-    </div>
-
-    <div class="menu-bottom">
-      <button class="btn btn-primary" type="button" data-modal="order">Order Online</button>
-      <button class="btn btn-secondary" type="button" data-modal="book">Book a Table</button>
+      <div class="menu-bottom">
+        <a class="btn btn-primary" href="contact.html#franchise">Partner With Us</a>
+        <a class="btn btn-secondary" href="index.html#brand">Brand</a>
+      </div>
     </div>
   </div>
-</div>
 
-<main id="main">
-  <section class="section">
-    <div class="container">
-      <div class="reveal">
-        <div class="kicker">Our Specialties</div>
-        <h1 class="h1" style="margin:6px 0 0;">Handcrafted drinks & fresh bites</h1>
-        <p class="muted" style="margin:10px 0 0; max-width: 70ch;">
-          Filter by category or search by name. Click “Add to Order” to save items locally (demo cart).
-        </p>
-      </div>
+  <main id="main" class="main-offset">
+    <section class="section">
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Signature offerings</div>
+          <h1 class="h1">Focused. Premium. Consistent.</h1>
+          <p class="muted lead measure">
+            A curated set of hero products supports brand clarity, operational consistency, and a premium guest experience.
+            Pricing is intentionally not displayed on this marketing website.
+          </p>
+        </div>
 
-      <div id="menuRoot" class="filters reveal">
-        <div class="filter-bar">
-          <div class="tabs" aria-label="Menu category filters">
-            <button class="tab" type="button" data-category="all" aria-pressed="true">All</button>
-            <button class="tab" type="button" data-category="coffee" aria-pressed="false">Coffee</button>
-            <button class="tab" type="button" data-category="tea" aria-pressed="false">Tea</button>
-            <button class="tab" type="button" data-category="bakery" aria-pressed="false">Bakery</button>
-            <button class="tab" type="button" data-category="seasonal" aria-pressed="false">Seasonal</button>
+        <div class="cta-band reveal space-top-md">
+          <div>
+            <div class="kicker">Franchise</div>
+            <h3 class="h3">Built for partners who value premium standards.</h3>
+            <p class="muted">Explore the opportunity and next steps.</p>
           </div>
-          <div style="flex:1"></div>
-          <label class="sr-only" for="menuSearch">Search menu</label>
-          <input class="input" id="menuSearch" type="search" placeholder="Search: cappuccino, chai, croissant..." style="max-width: 340px" />
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="contact.html#franchise">Franchise Enquiry</a>
+            <a class="btn btn-secondary" href="index.html#opportunity">Opportunity</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="coffee" aria-label="Coffee">
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Coffee</div>
+          <h2 class="h2">Signature espresso craft.</h2>
+          <p class="muted lead measure">Designed for speed, consistency, and premium perception.</p>
         </div>
 
-        <!-- Category anchors for dropdown menu -->
-        <div id="coffee" class="sr-only" aria-hidden="true"></div>
-        <div id="tea" class="sr-only" aria-hidden="true"></div>
-        <div id="bakery" class="sr-only" aria-hidden="true"></div>
-        <div id="seasonal" class="sr-only" aria-hidden="true"></div>
-
-        <div class="grid-3" style="margin-top:10px;">
-          <!-- COFFEE -->
-          <article class="card item-card shadow menu-item" data-category="coffee" data-name="Espresso">
-            <div class="item-media"><img src="assets/menu1.jpg" alt="Coffee placeholder" /></div>
+        <div class="grid-3 space-top-md">
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-4.jpg" alt="Coffee offering image" /></div>
             <div class="item-body">
-              <h3>Espresso</h3><div class="muted">Shot of bold, aromatic espresso.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹109</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Single shot</span><span class="tag red">Bold</span></div>
+              <div class="badge">Signature</div>
+              <h3>Espresso</h3>
+              <div class="muted">Bold, clean, and calibrated for consistency.</div>
+              <div class="tags"><span class="tag accent">Premium</span><span class="tag">Standardized</span></div>
             </div>
           </article>
-
-          <article class="card item-card shadow menu-item" data-category="coffee" data-name="Americano">
-            <div class="item-media"><img src="assets/menu1.jpg" alt="Coffee placeholder" /></div>
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-4.jpg" alt="Coffee offering image" /></div>
             <div class="item-body">
-              <h3>Americano</h3><div class="muted">Espresso topped with hot water.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹139</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Classic</span></div>
+              <div class="badge">Core</div>
+              <h3>Cappuccino</h3>
+              <div class="muted">Balanced texture with a refined finish.</div>
+              <div class="tags"><span class="tag">Classic</span><span class="tag accent">Guest favorite</span></div>
             </div>
           </article>
-
-          <article class="card item-card shadow menu-item" data-category="coffee" data-name="Cappuccino">
-            <div class="item-media"><img src="assets/menu1.jpg" alt="Coffee placeholder" /></div>
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-4.jpg" alt="Coffee offering image" /></div>
             <div class="item-body">
-              <h3>Cappuccino</h3><div class="muted">Velvety foam + balanced espresso.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹179</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag red">Best-seller</span><span class="tag">Dairy / Oat</span></div>
-            </div>
-          </article>
-
-          <article class="card item-card shadow menu-item" data-category="coffee" data-name="Cafe Latte">
-            <div class="item-media"><img src="assets/menu1.jpg" alt="Coffee placeholder" /></div>
-            <div class="item-body">
-              <h3>Café Latte</h3><div class="muted">Smooth espresso with steamed milk.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹189</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Comfort</span><span class="tag">Dairy / Oat</span></div>
-            </div>
-          </article>
-
-          <!-- TEA -->
-          <article class="card item-card shadow menu-item" data-category="tea" data-name="Masala Chai">
-            <div class="item-media"><img src="assets/hero3.jpg" alt="Tea placeholder" /></div>
-            <div class="item-body">
-              <h3>Masala Chai</h3><div class="muted">Spiced, simmered, served hot.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹99</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag red">Signature</span><span class="tag">Spiced</span></div>
-            </div>
-          </article>
-
-          <article class="card item-card shadow menu-item" data-category="tea" data-name="Ginger Lemon Tea">
-            <div class="item-media"><img src="assets/hero3.jpg" alt="Tea placeholder" /></div>
-            <div class="item-body">
-              <h3>Ginger Lemon Tea</h3><div class="muted">Zesty, soothing, and light.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹119</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Refreshing</span><span class="tag">Caffeine-free</span></div>
-            </div>
-          </article>
-
-          <article class="card item-card shadow menu-item" data-category="tea" data-name="Green Tea">
-            <div class="item-media"><img src="assets/hero3.jpg" alt="Tea placeholder" /></div>
-            <div class="item-body">
-              <h3>Green Tea</h3><div class="muted">Clean, calm, and crisp.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹109</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Light</span></div>
-            </div>
-          </article>
-
-          <!-- BAKERY -->
-          <article class="card item-card shadow menu-item" data-category="bakery" data-name="Butter Croissant">
-            <div class="item-media"><img src="assets/menu2.jpg" alt="Bakery placeholder" /></div>
-            <div class="item-body">
-              <h3>Butter Croissant</h3><div class="muted">Flaky layers, golden crust.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹129</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Contains gluten</span></div>
-            </div>
-          </article>
-
-          <article class="card item-card shadow menu-item" data-category="bakery" data-name="Chocolate Chip Cookie">
-            <div class="item-media"><img src="assets/menu2.jpg" alt="Bakery placeholder" /></div>
-            <div class="item-body">
-              <h3>Chocolate Chip Cookie</h3><div class="muted">Crisp edge, gooey center.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹89</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Contains dairy</span></div>
-            </div>
-          </article>
-
-          <article class="card item-card shadow menu-item" data-category="bakery" data-name="Banana Walnut Loaf">
-            <div class="item-media"><img src="assets/menu2.jpg" alt="Bakery placeholder" /></div>
-            <div class="item-body">
-              <h3>Banana Walnut Loaf</h3><div class="muted">Moist loaf with toasted walnuts.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹149</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag red">Contains nuts</span><span class="tag">Contains gluten</span></div>
-            </div>
-          </article>
-
-          <article class="card item-card shadow menu-item" data-category="bakery" data-name="Veg Puff">
-            <div class="item-media"><img src="assets/menu2.jpg" alt="Bakery placeholder" /></div>
-            <div class="item-body">
-              <h3>Veg Puff</h3><div class="muted">Spiced veg filling in flaky pastry.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹99</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Savory</span></div>
-            </div>
-          </article>
-
-          <!-- SEASONAL -->
-          <article class="card item-card shadow menu-item" data-category="seasonal" data-name="Cold Brew Tonic">
-            <div class="item-media"><img src="assets/hero2.jpg" alt="Seasonal placeholder" /></div>
-            <div class="item-body">
-              <h3>Cold Brew Tonic</h3><div class="muted">Citrusy tonic + smooth cold brew.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹219</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Iced</span><span class="tag red">Seasonal</span></div>
-            </div>
-          </article>
-
-          <article class="card item-card shadow menu-item" data-category="seasonal" data-name="Rose Falooda Shake">
-            <div class="item-media"><img src="assets/hero1.jpg" alt="Seasonal placeholder" /></div>
-            <div class="item-body">
-              <h3>Rose Falooda Shake</h3><div class="muted">Creamy, floral, and festive.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹249</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Sweet</span><span class="tag red">Limited</span></div>
-            </div>
-          </article>
-
-          <article class="card item-card shadow menu-item" data-category="seasonal" data-name="Mango Iced Tea">
-            <div class="item-media"><img src="assets/hero3.jpg" alt="Seasonal placeholder" /></div>
-            <div class="item-body">
-              <h3>Mango Iced Tea</h3><div class="muted">Tropical, bright, and chilled.</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
-                <div class="price">₹179</div><button class="btn btn-secondary" type="button" data-add>Add to Order</button>
-              </div>
-              <div class="tags"><span class="tag">Iced</span><span class="tag">Fruity</span></div>
+              <div class="badge">Core</div>
+              <h3>Café Latte</h3>
+              <div class="muted">Smooth, approachable, and consistently executed.</div>
+              <div class="tags"><span class="tag">Comfort</span><span class="tag">Premium</span></div>
             </div>
           </article>
         </div>
+      </div>
+    </section>
 
-        <div id="menuEmpty" class="card pad shadow" style="display:none; margin-top:14px;">
-          <strong>No items found.</strong>
-          <p class="muted" style="margin:6px 0 0;">Try a different category or search term.</p>
+    <section class="section" id="tea" aria-label="Tea">
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Tea</div>
+          <h2 class="h2">A refined tea program.</h2>
+          <p class="muted lead measure">A premium tea set designed to reflect brand culture and deliver consistent quality across locations.</p>
+        </div>
+
+        <div class="grid-3 space-top-md">
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-3.jpg" alt="Tea offering image" /></div>
+            <div class="item-body">
+              <div class="badge">Signature</div>
+              <h3>Masala Chai</h3>
+              <div class="muted">Warm, aromatic, and unmistakably premium.</div>
+              <div class="tags"><span class="tag accent">Signature</span><span class="tag">Consistent</span></div>
+            </div>
+          </article>
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-3.jpg" alt="Tea offering image" /></div>
+            <div class="item-body">
+              <div class="badge">Core</div>
+              <h3>Green Tea</h3>
+              <div class="muted">Clean and minimal, with a calm finish.</div>
+              <div class="tags"><span class="tag">Light</span><span class="tag">Premium</span></div>
+            </div>
+          </article>
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-3.jpg" alt="Tea offering image" /></div>
+            <div class="item-body">
+              <div class="badge">Core</div>
+              <h3>Ginger Lemon</h3>
+              <div class="muted">Bright and balanced, designed for repeat appeal.</div>
+              <div class="tags"><span class="tag">Balanced</span><span class="tag accent">All-day</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="bakery" aria-label="Bakery">
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Bakery</div>
+          <h2 class="h2">Fresh, focused, premium.</h2>
+          <p class="muted lead measure">Curated bakery staples that complement the brand experience—without an oversized menu.</p>
+        </div>
+
+        <div class="grid-3 space-top-md">
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-5.jpg" alt="Bakery offering image" /></div>
+            <div class="item-body">
+              <div class="badge">Core</div>
+              <h3>Butter Croissant</h3>
+              <div class="muted">Flaky layers with premium texture and finish.</div>
+              <div class="tags"><span class="tag">Classic</span><span class="tag accent">Premium</span></div>
+            </div>
+          </article>
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-5.jpg" alt="Bakery offering image" /></div>
+            <div class="item-body">
+              <div class="badge">Core</div>
+              <h3>Chocolate Cookie</h3>
+              <div class="muted">Clean flavors, consistent bake, high repeat appeal.</div>
+              <div class="tags"><span class="tag">Comfort</span><span class="tag">Consistent</span></div>
+            </div>
+          </article>
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-5.jpg" alt="Bakery offering image" /></div>
+            <div class="item-body">
+              <div class="badge">Core</div>
+              <h3>Banana Loaf</h3>
+              <div class="muted">Moist, premium, and designed for dependable execution.</div>
+              <div class="tags"><span class="tag">Staple</span><span class="tag accent">Guest favorite</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seasonal" aria-label="Seasonal">
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Seasonal</div>
+          <h2 class="h2">Limited-time drops, thoughtfully done.</h2>
+          <p class="muted lead measure">Seasonal rotation supports marketing moments while keeping operations stable.</p>
+        </div>
+
+        <div class="grid-3 space-top-md">
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-6.jpg" alt="Seasonal offering image" /></div>
+            <div class="item-body">
+              <div class="badge">Seasonal</div>
+              <h3>Cold Brew Tonic</h3>
+              <div class="muted">Bright, premium, and designed for warm seasons.</div>
+              <div class="tags"><span class="tag accent">Seasonal</span><span class="tag">Premium</span></div>
+            </div>
+          </article>
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-6.jpg" alt="Seasonal offering image" /></div>
+            <div class="item-body">
+              <div class="badge">Limited</div>
+              <h3>Rose Falooda</h3>
+              <div class="muted">A signature moment—refined and memorable.</div>
+              <div class="tags"><span class="tag">Limited</span><span class="tag accent">Brand moment</span></div>
+            </div>
+          </article>
+          <article class="card item-card shadow reveal">
+            <div class="item-media"><img src="assets/image-6.jpg" alt="Seasonal offering image" /></div>
+            <div class="item-body">
+              <div class="badge">Seasonal</div>
+              <h3>Mango Iced Tea</h3>
+              <div class="muted">Tropical, clean, and designed for repeat appeal.</div>
+              <div class="tags"><span class="tag">Seasonal</span><span class="tag">All-day</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-title">Singh’s Cafe</h3>
+        <p class="muted">Premium hospitality brand built for consistency, scalability, and long-term growth.</p>
+        <div class="social" aria-label="Social links">
+          <a href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-5 4.5A5.5 5.5 0 1 1 6.5 14 5.5 5.5 0 0 1 12 8.5zm0 2A3.5 3.5 0 1 0 15.5 14 3.5 3.5 0 0 0 12 10.5zM18 6.2a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h2V5h-2a4 4 0 0 0-4 4v3H8v3h2v7h3v-7h2.1l.9-3H13V9a1 1 0 0 1 1-1z"/></svg></a>
+          <a href="#" aria-label="X"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.6l-5.2-6.7L5.3 22H2l7.3-8.4L1 2h6.7l4.7 6.1L18.9 2zm-1.2 18h1.8L6.3 4H4.4l13.3 16z"/></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Contact</h3>
+        <div class="muted footer-meta">
+          <div class="meta-row">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 9.5A2.5 2.5 0 1 0 12 6.5a2.5 2.5 0 0 0 0 5z"/></svg>
+            <div>MG Road, Bengaluru, India</div>
+          </div>
+          <div class="meta-row">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.3 11.3 0 0 0 3.6.58 1 1 0 0 1 1 1V21a1 1 0 0 1-1 1C10.4 22 2 13.6 2 3a1 1 0 0 1 1-1h4.4a1 1 0 0 1 1 1 11.3 11.3 0 0 0 .58 3.6 1 1 0 0 1-.24 1l-2.18 2.2z"/></svg>
+            <div>+91 98765 43210</div>
+          </div>
+          <div class="meta-row">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 4 8 5 8-5V6l-8 5-8-5v2z"/></svg>
+            <div>hello@singhscafe.example</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Explore</h3>
+        <div class="muted footer-meta">
+          <div><strong>Opportunity:</strong> Franchise partnerships</div>
+          <div><strong>Standards:</strong> Premium brand execution</div>
+        </div>
+        <div class="footer-links space-top-sm">
+          <a href="about.html">About</a><br/>
+          <a href="contact.html#franchise">Franchise enquiry</a>
         </div>
       </div>
     </div>
-  </section>
-</main>
 
-<footer class="site-footer">
-  <div class="container footer-grid">
-    <div>
-      <h3 class="footer-title">Singh’s Cafe</h3>
-      <p class="muted">Bold brews, bright mornings, and fresh bites — crafted with love and a little spice.</p>
-      <div class="social" aria-label="Social links">
-        <a href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-5 4.5A5.5 5.5 0 1 1 6.5 14 5.5 5.5 0 0 1 12 8.5zm0 2A3.5 3.5 0 1 0 15.5 14 3.5 3.5 0 0 0 12 10.5zM18 6.2a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg></a>
-        <a href="#" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h2V5h-2a4 4 0 0 0-4 4v3H8v3h2v7h3v-7h2.1l.9-3H13V9a1 1 0 0 1 1-1z"/></svg></a>
-        <a href="#" aria-label="X"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.6l-5.2-6.7L5.3 22H2l7.3-8.4L1 2h6.7l4.7 6.1L18.9 2zm-1.2 18h1.8L6.3 4H4.4l13.3 16z"/></svg></a>
-      </div>
+    <div class="container footer-bottom">
+      <div>© <span id="year"></span> Singh’s Cafe. All rights reserved.</div>
+      <div>Made with HTML • CSS • JS</div>
     </div>
+  </footer>
 
-    <div>
-      <h3 class="footer-title">Visit</h3>
-      <div class="muted" style="display:grid; gap:8px;">
-        <div style="display:flex; gap:10px; align-items:flex-start;">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 9.5A2.5 2.5 0 1 0 12 6.5a2.5 2.5 0 0 0 0 5z"/></svg>
-          <div>MG Road, Bengaluru, India</div>
-        </div>
-        <div style="display:flex; gap:10px; align-items:flex-start;">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.3 11.3 0 0 0 3.6.58 1 1 0 0 1 1 1V21a1 1 0 0 1-1 1C10.4 22 2 13.6 2 3a1 1 0 0 1 1-1h4.4a1 1 0 0 1 1 1 11.3 11.3 0 0 0 .58 3.6 1 1 0 0 1-.24 1l-2.18 2.2z"/></svg>
-          <div>+91 98765 43210</div>
-        </div>
-        <div style="display:flex; gap:10px; align-items:flex-start;">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 4 8 5 8-5V6l-8 5-8-5v2z"/></svg>
-          <div>hello@singhscafe.example</div>
-        </div>
-      </div>
-    </div>
+  <button class="icon-btn back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.5 5.5 14l1.4 1.4L12 10.3l5.1 5.1L18.5 14 12 7.5z"/></svg>
+  </button>
 
-    <div>
-      <h3 class="footer-title">Hours</h3>
-      <div class="muted" style="display:grid; gap:8px;">
-        <div><strong>Mon–Fri:</strong> 8:00 AM – 10:00 PM</div>
-        <div><strong>Sat–Sun:</strong> 8:00 AM – 11:00 PM</div>
-      </div>
-      <div style="margin-top:12px" class="footer-links">
-        <a href="specialties.html">Explore menu</a><br/>
-        <a href="contact.html">Contact us</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="container" style="margin-top:22px; border-top:1px solid var(--border); padding-top:16px; display:flex; gap:12px; flex-wrap:wrap; justify-content:space-between; color:var(--muted)">
-    <div>© <span id="year"></span> Singh’s Cafe. All rights reserved.</div>
-    <div>Made with HTML • CSS • JS</div>
-  </div>
-</footer>
-
-<!-- Modal -->
-<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-card">
-    <div class="modal-head">
-      <h3 class="modal-title" id="modalTitle">Modal</h3>
-      <button class="icon-btn" id="modalClose" type="button" aria-label="Close modal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7 4.3 4.3l6.3 6.3 6.3-6.3 1.4 1.4z"/></svg></button>
-    </div>
-    <div class="modal-body" id="modalBody"></div>
-  </div>
-</div>
-
-<!-- Toasts -->
-<div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="true"></div>
-
-<!-- Back to top -->
-<button class="icon-btn back-to-top" id="backToTop" type="button" aria-label="Back to top">
-  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.5 5.5 14l1.4 1.4L12 10.3l5.1 5.1L18.5 14 12 7.5z"/></svg>
-</button>
-
-<script src="js/main.js"></script>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-
-  <!-- Floating quick actions -->
-  <div class="quick-actions" aria-label="Quick actions">
-    <a class="qa-btn primary" href="contact.html#reserve" aria-label="Book a table">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 7V5a4 4 0 0 1 8 0v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6 7h12l-1 14H7L6 7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-      Book
-    </a>
-    <a class="qa-btn" href="specialties.html" aria-label="Explore menu">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      Menu
-    </a>
-  </div>
-
+  <script src="js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

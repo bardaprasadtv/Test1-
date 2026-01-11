@@ -66,26 +66,6 @@
     if (e.target === menuOverlay) closeMenu();
   });
 
-  // ----- specialties dropdown (desktop)
-  const ddBtn = $("#specialtiesDropdownBtn");
-  const ddMenu = $("#specialtiesDropdownMenu");
-  const ddWrap = ddBtn?.closest(".nav-item");
-
-  const closeDropdown = () => {
-    ddWrap?.classList.remove("open");
-    ddBtn?.setAttribute("aria-expanded", "false");
-  };
-
-  ddBtn?.addEventListener("click", () => {
-    const isOpen = ddWrap?.classList.toggle("open");
-    ddBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
-  });
-
-  document.addEventListener("click", (e) => {
-    if (!ddWrap) return;
-    if (!ddWrap.contains(e.target)) closeDropdown();
-  });
-
   // close mobile menu on navigation click
   $$("[data-nav]").forEach((a) => a.addEventListener("click", closeMenu));
 
@@ -102,7 +82,6 @@
 
     e.preventDefault();
     closeMenu();
-    closeDropdown();
     target.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
@@ -160,43 +139,6 @@
   setSlide(0);
   startAuto();
   parallax();
-
-  // ----- modal
-  const modal = $("#modal");
-  const modalBody = $("#modalBody");
-  const modalTitle = $("#modalTitle");
-  const modalClose = $("#modalClose");
-
-  const openModal = (title, html) => {
-    if (!modal) return;
-    modalTitle.textContent = title;
-    modalBody.innerHTML = html;
-    modal.classList.add("open");
-    modal.setAttribute("aria-hidden", "false");
-    document.documentElement.style.overflow = "hidden";
-  };
-
-  const closeModal = () => {
-    if (!modal) return;
-    modal.classList.remove("open");
-    modal.setAttribute("aria-hidden", "true");
-    document.documentElement.style.overflow = "";
-  };
-
-  modalClose?.addEventListener("click", closeModal);
-  modal?.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
-
-  $$("[data-modal]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const type = btn.getAttribute("data-modal");
-      if (type === "order") {
-        openModal("Order Online", `<p class="muted">Demo only. Add your real ordering link later.</p>`);
-      } else {
-        openModal("Book a Table", `<p class="muted">Demo only. Add booking form / WhatsApp / phone link.</p>`);
-      }
-    });
-  });
 
   // ----- back to top
   const backToTop = $("#backToTop");
